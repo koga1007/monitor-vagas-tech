@@ -15,7 +15,9 @@ Power BI & Power Query** (Visualização e Dashboard interativo)
 
 Como Executar o Script de Coleta
 
- 📊 Dashboard Interativo do Projeto**
+ 📊 Dashboard Interativo do Projeto
+
+ 
 Visão geral do painel interativo desenvolvido no Power BI:
 
 ![Dashboard Power BI](./assets/img/<img width="1467" height="724" alt="dashboard" src="https://github.com/user-attachments/assets/837f4db6-5a5d-4f23-8a56-7b03930383cb" />
