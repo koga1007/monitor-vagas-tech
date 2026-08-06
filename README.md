@@ -9,7 +9,7 @@ Tecnologias Utilizadas
 Python (Requests, Logging)
 API Adzuna (Fonte de dados de vagas)
 MongoDB (Persistência NoSQL)
-Power BI & Power Query** (Visualização e Dashboard interativo)
+Power BI & Power Query (Visualização e Dashboard interativo)
 
 ---
 
